@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79398736160",
+    "project_id": "quickconsultation-76db8",
+    "storage_bucket": "quickconsultation-76db8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79398736160:android:6b81651eae94f2b8b68745",
+        "android_client_info": {
+          "package_name": "com.grandfrog.quickconsultation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIlanFcaqC2YNa3edIOCJK7SB6KGoGu2Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
