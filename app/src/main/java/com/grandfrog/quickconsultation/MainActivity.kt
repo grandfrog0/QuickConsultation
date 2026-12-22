@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.grandfrog.quickconsultation.ui.navigation.AppNavigation
 import com.grandfrog.quickconsultation.ui.screens.DoctorsScreen
 import com.grandfrog.quickconsultation.ui.theme.QuickConsultationTheme
 
@@ -20,7 +21,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             QuickConsultationTheme {
-                DoctorsScreen({chatId, doctorName -> })
+                AppNavigation()
             }
         }
     }
